@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35683192/README.md)
 # System-Level 6G (IMT-2030) and UWB Spectrum Coexistence Simulator
 
 **Author:** Abolfazl Alizadeh (*Department of Electrical Engineering, Ferdowsi University of Mashhad*)  
@@ -36,7 +35,7 @@ Ultra-Wideband (UWB) radios operating in Channel 9 ($f_c = 7.9872\text{ GHz}$, $
 ![Main-Lobe Collision at 40m](figures/fig3_main_lobe_collision_time_series_40m.png)
 ![Traffic Load Sensitivity](figures/fig4_network_traffic_load_sensitivity.png)
 
-- **Main-Lobe Spikes at Close Range ($40\text{ m}$ 2D):** When the central gNB round-robin scheduler serves a co-aligned cellular UE ($7.6\%$ of slots), the $32.2\text{ dBi}$ main beam strikes the UWB receiver at $-5.8\text{ dBm}$ (driving post-processing SINR to $-47.0\text{ dB}$), while side-lobe slots ($24.4\%$) plateau around $-51.2\text{ dBm}$ ($	ext{SINR} = -1.6\text{ dB}$).
+- **Main-Lobe Spikes at Close Range ($40\text{ m}$ 2D):** When the central gNB round-robin scheduler serves a co-aligned cellular UE ($7.6\%$ of slots), the $32.2\text{ dBi}$ main beam strikes the UWB receiver at $-5.8\text{ dBm}$ (driving post-processing SINR to $-47.0\text{ dB}$), while side-lobe slots ($24.4\%$) plateau around $-51.2\text{ dBm}$ ($\text{SINR} = -1.6\text{ dB}$).
 - **Network Load Sensitivity ($\rho = 10\% \to 100\%$):** As active downlink load increases from $10\%$ to $100\%$, median interference rises from $-90.3\text{ dBm}$ to $-69.0\text{ dBm}$, and the fraction of downlink slots compliant with the ITU-R $I/N = -6\text{ dB}$ ($-86\text{ dBm}$) protection criterion collapses from $\sim 60\%$ to $0\%$.
 
 ### 3. Dual-Operator Tower Sharing & The "Hidden Beam" Failure of LBT
